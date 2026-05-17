@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 6.7%;
+    --foreground: 0 0% 100%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 100%;
+    --popover: 0 0% 6.7%;
+    --popover-foreground: 0 0% 100%;
+    --primary: 0 0% 100%;
+    --primary-foreground: 0 0% 6.7%;
+    --secondary: 0 0% 10%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 0 0% 10%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 0 0% 10%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 4 99% 52%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 20%;
+    --input: 0 0% 20%;
+    --ring: 0 0% 100%;
+    --radius: 0.75rem;
+  }
+
+  body {
+    @apply bg-kairo-black text-white font-dm antialiased;
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-prata;
+    letter-spacing: -0.015em;
+    line-height: 1.2;
+  }
+
+  ::selection {
+    background: #ffffff;
+    color: #111111;
+  }
+
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: #111111; }
+  ::-webkit-scrollbar-thumb { background: #333333; border-radius: 3px; }
+  ::-webkit-scrollbar-thumb:hover { background: #999999; }
+}
+
+@layer components {
+  .container-kairo {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+  @media (max-width: 768px) {
+    .container-kairo {
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
+  }
+
+  .section-padding {
+    padding-top: clamp(4rem, 10vh, 8rem);
+    padding-bottom: clamp(4rem, 10vh, 8rem);
+  }
+
+  .text-display-xl {
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: 1.0;
+    letter-spacing: -0.015em;
+  }
+
+  .text-h2-large {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  .text-h2-medium {
+    font-size: 2rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  .text-h3 {
+    font-size: 1.5rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  .text-h4 {
+    font-size: 1.125rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+  }
+
+  .text-mono-data {
+    font-size: clamp(3rem, 5vw, 5rem);
+    line-height: 1.0;
+    letter-spacing: -0.05em;
+  }
+}
+
+@keyframes scroll-float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(1rem); }
+}
